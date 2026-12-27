@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hedgehog Router Control</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#101827;color:white;
+ font-family:Arial,sans-serif
+}
+header{
+ background:#19263a;padding:22px;
+ border-bottom:1px solid #34445b
+}
+header h2{color:#60a5fa;margin:0}
+header p{color:#9caec4}
+.container{padding:18px;max-width:850px;margin:auto}
+.card{
+ background:#1b293d;padding:18px;
+ border-radius:13px;margin-bottom:15px;
+ border:1px solid #34445b
+}
+h3{margin-top:0;color:#60a5fa}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:#26374f;padding:15px;border-radius:10px}
+.number{font-size:25px;font-weight:bold}
+input{
+ width:100%;padding:13px;margin:8px 0;
+ border:1px solid #43536b;border-radius:8px;
+ background:#101827;color:white
+}
+button{
+ padding:12px;border:0;border-radius:8px;
+ background:#2563eb;color:white;
+ width:100%;margin-top:8px;font-size:15px
+}
+button.secondary{background:#475569}
+button.danger{background:#b91c1c}
+.device{
+ background:#26374f;padding:13px;
+ border-radius:9px;margin:10px 0
+}
+.small{color:#9caec4;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+<h2>🦔 Hedgehog Router</h2>
+<p>نظام إدارة الشبكة الخاصة</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>لوحة التحكم الرئيسية</h3>
+<div class="stats">
+<div class="stat">
+<div class="small">حالة الاتصال</div>
+<div class="number">غير متصل</div>
+</div>
+<div class="stat">
+<div class="small">الأجهزة المكتشفة</div>
+<div class="number">--</div>
+</div>
+</div>
+<p class="small">هذه الواجهة تجريبية ولم تتصل بالراوتر بعد.</p>
+</div>
+
+<div class="card">
+<h3>📱 إدارة الأجهزة</h3>
+<div class="device">
+<strong>قائمة الأجهزة</strong>
+<p class="small">ستظهر الأجهزة الحقيقية بعد ربط النظام بالراوتر.</p>
+<button class="secondary" onclick="alert('هذه الميزة تحتاج ربط الراوتر')">تحديث الأجهزة</button>
+</div>
+</div>
+
+<div class="card">
+<h3>📶 إعدادات Wi-Fi</h3>
+<label>اسم الشبكة</label>
+<input id="wifiName" placeholder="اسم الشبكة الجديد">
+<label>كلمة مرور الشبكة</label>
+<input id="wifiPass" type="password" placeholder="كلمة المرور الجديدة">
+<button onclick="alert('هذه معاينة فقط. لم يتم تغيير إعدادات الراوتر.')">حفظ إعدادات الشبكة</button>
+</div>
+
+<div class="card">
+<h3>🔐 حساب المالك</h3>
+<label>كلمة المرور الجديدة</label>
+<input id="ownerPass" type="password" placeholder="كلمة مرور جديدة">
+<button onclick="alert('تحتاج هذه الميزة إلى نظام مصادقة حقيقي.')">تغيير كلمة مرور المالك</button>
+</div>
+
+<div class="card">
+<h3>🛡️ إعدادات الحماية</h3>
+<p>حماية لوحة الإدارة</p>
+<button class="secondary" onclick="alert('إعداد الحماية يحتاج ربط الخادم')">إعدادات تسجيل الدخول</button>
+<button class="secondary" onclick="alert('إعداد الجلسات يحتاج ربط الخادم')">إدارة الجلسات</button>
+</div>
+
+<div class="card">
+<h3>📋 سجل النشاطات</h3>
+<p class="small">سيظهر هنا سجل عمليات الإدارة بعد تفعيل النظام.</p>
+</div>
+
+</div>
+</body>
+</html>
